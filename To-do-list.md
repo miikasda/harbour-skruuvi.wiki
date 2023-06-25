@@ -15,6 +15,11 @@ Contributions are welcome.
 - Add support for reading the battery voltage
 - Add support for reading the movement counter
 - Add support to update the RuuviTags firmware
+- Add support for other architectures
+  - Currently only aarch64 is supported. I need to get physical devices with other architectures to be able to support those.
+- Add about page to the application
+  - Should be opened when the logo is clicked in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
+  - Use [Opal](https://github.com/Pretty-SFOS/opal) for this
 
 
 ## Finished
