@@ -20,6 +20,9 @@ Contributions are welcome.
 - Add about page to the application
   - Should be opened when the logo is clicked in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
   - Use [Opal](https://github.com/Pretty-SFOS/opal) for this
+- Add support to read the [advertisement](https://docs.ruuvi.com/communication/bluetooth-advertisements) messages of RuuviTags in background when app is running
+  - This would allow to log the sensor readings more frequent while the app is running
+  - Should probably be optional feature
 
 
 ## Finished
