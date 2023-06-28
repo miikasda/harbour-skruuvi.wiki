@@ -23,6 +23,10 @@ Contributions are welcome.
 - Add support to read the [advertisement](https://docs.ruuvi.com/communication/bluetooth-advertisements) messages of RuuviTags in background when app is running
   - This would allow to log the sensor readings more frequent while the app is running
   - Should probably be optional feature
+- Add support for sending the data straight to external database
+  - This should be optional feature
+- Add "Fetch new data" option to Select device [ContextMenu](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/SelectDevicePage.qml#L178C16-L178C16)
+  - This idea came from community member mdx
 
 
 ## Finished
