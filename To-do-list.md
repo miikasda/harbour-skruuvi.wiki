@@ -7,6 +7,7 @@ Contributions are welcome.
 - Add support for distinguishing the different RuuviTag sensor
   - Devices could be distinguished with different images in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
   - We can get information from the model in [listdevices.cpp](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/src/listdevices.cpp#L66)
+  - When doing this, do also the "Change the product images to transparent images" task
 - Get rid of Python dependency
   - use bluez directly with DBus interface
 - Add notification to [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml) if bluetooth is not turned on
@@ -16,7 +17,7 @@ Contributions are welcome.
 - Add support for reading the movement counter
 - Add support to update the RuuviTags firmware
 - Add support for other architectures
-  - Currently only aarch64 is supported. I need to get physical devices with other architectures to be able to support those.
+  - Currently only aarch64 and armv7hl is supported. I need to get physical devices with other architectures to be able to support those.
 - Add about page to the application
   - Should be opened when the logo is clicked in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
   - Use [Opal](https://github.com/Pretty-SFOS/opal) for this
@@ -29,6 +30,18 @@ Contributions are welcome.
   - This idea came from community member mdx
 - In [plotDataPage](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/plotDataPage.qml) if only start time is selected, plot all sensor readings starting from this date. Similarly if only end date is selected, plot all sensor readings up to that date
   - This idea came from community member mdx
+- Change the product images to transparent images
+  - One can be found [here](https://ruuvi.com/i/u/ruuvi-tag-menu-v2.png)
+  - When doing this, do also the "Add support for distinguishing the different RuuviTag sensor" task
+  - This idea came from community member attah
+- Change the [screenshot](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/screenshots/select_device.png) showing the [selectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/qml/pages/SelectDevicePage.qml) with open menu
+  - This way users get hint that each device has menu options
+  - This idea came from community member attah
+- Add the missing pyotherside requirement to [spec](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/rpm/harbour-skruuvi.spec) pyotherside-qml-plugin-python3-qt5
+  - Requires: pyotherside-qml-plugin-python3-qt5
+  - If user has not downloaded any other app wich uses pyotherside it will fail with file:///usr/share/harbour-skruuvi/qml/pages/GetDataPage.qml:20:1: module "io.thp.pyotherside" is not installed
+  - Thanks to community member Keto for reporting this bug
+
 
 ## Finished
 
