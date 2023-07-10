@@ -28,8 +28,6 @@ Contributions are welcome.
   - This should be optional feature
 - Add "Fetch new data" option to Select device [ContextMenu](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/SelectDevicePage.qml#L178C16-L178C16)
   - This idea came from community member mdx
-- In [plotDataPage](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/plotDataPage.qml) if only start time is selected, plot all sensor readings starting from this date. Similarly if only end date is selected, plot all sensor readings up to that date
-  - This idea came from community member mdx
 - Change the product images to transparent images
   - One can be found [here](https://ruuvi.com/i/u/ruuvi-tag-menu-v2.png)
   - When doing this, do also the "Add support for distinguishing the different RuuviTag sensor" task
@@ -37,11 +35,12 @@ Contributions are welcome.
 - Change the [screenshot](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/screenshots/select_device.png) showing the [selectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/qml/pages/SelectDevicePage.qml) with open menu
   - This way users get hint that each device has menu options
   - This idea came from community member attah
-- Add the missing pyotherside requirement to [spec](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/rpm/harbour-skruuvi.spec) pyotherside-qml-plugin-python3-qt5
-  - Requires: pyotherside-qml-plugin-python3-qt5
-  - If user has not downloaded any other app wich uses pyotherside it will fail with file:///usr/share/harbour-skruuvi/qml/pages/GetDataPage.qml:20:1: module "io.thp.pyotherside" is not installed
-  - Thanks to community member Keto for reporting this bug
 
 
 ## Finished
+
+| Task                                                                                                                                                                  | Requested by | Commit                                                                                                 | Released in    |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------|----------------|
+| Add the missing pyotherside requirement to [spec](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/rpm/harbour-skruuvi.spec) | Keto         | [1e637f9](https://github.com/miikasda/harbour-skruuvi/commit/1e637f9955c6f1abd7f2de699c658ecb6576251a) | To be released |
+| Improve custom time interval plot logic                                                                                                                               | mdx          | [358cc48](https://github.com/miikasda/harbour-skruuvi/commit/358cc48aef4f40bfa6f8d86d3763f31a5c4b753d) | To be released |
 
