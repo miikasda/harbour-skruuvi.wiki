@@ -35,6 +35,8 @@ Contributions are welcome.
 - Change the [screenshot](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/screenshots/select_device.png) showing the [selectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/qml/pages/SelectDevicePage.qml) with open menu
   - This way users get hint that each device has menu options
   - This idea came from community member attah
+- Improve the [plotting](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/qml/pages/GraphData.qml) for long time periods
+  - Change the name of the weekday to be dd.mm
 
 
 ## Finished
