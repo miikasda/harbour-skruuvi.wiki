@@ -7,7 +7,8 @@ Contributions are welcome.
 - Add support for distinguishing the different RuuviTag sensor
   - Devices could be distinguished with different images in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
   - We can get information from the model in [listdevices.cpp](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/src/listdevices.cpp#L66)
-  - When doing this, do also the "Change the product images to transparent images" task
+    - No we cant. The Charasteristic show model "Ruuvi B" for all device types.
+    - Need to find other way for this. One could be to check what sensors we have and decide the model that way
 - Get rid of Python dependency
   - use bluez directly with DBus interface
 - Add notification to [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml) if bluetooth is not turned on
@@ -26,23 +27,16 @@ Contributions are welcome.
   - This should be optional feature
 - Add "Fetch new data" option to Select device [ContextMenu](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/SelectDevicePage.qml#L178C16-L178C16)
   - This idea came from community member mdx
-- Change the product images to transparent images
-  - One can be found [here](https://ruuvi.com/i/u/ruuvi-tag-menu-v2.png)
-  - When doing this, do also the "Add support for distinguishing the different RuuviTag sensor" task
-  - This idea came from community member attah
-- Change the [screenshot](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/screenshots/select_device.png) showing the [selectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/qml/pages/SelectDevicePage.qml) with open menu
-  - This way users get hint that each device has menu options
-  - This idea came from community member attah
-- Change to fullscreen view of [graph](https://github.com/miikasda/harbour-skruuvi/blob/e74d2293f8fc5315300c156f29f4a88c3a549c47/qml/modules/GraphData/GraphData.qml) when its clicked in [PlotDataPage](https://github.com/miikasda/harbour-skruuvi/blob/e74d2293f8fc5315300c156f29f4a88c3a549c47/qml/pages/PlotDataPage.qml)
-  - Show it as horizontally in new page
 
 
 ## Finished
 
-| Task                                                                                                                                                                  | Requested by | Commit                                                                                                 | Released in    |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------|----------------|
-| Add the missing pyotherside requirement to [spec](https://github.com/miikasda/harbour-skruuvi/blob/11bc16a85433bb08fb1c22d1aa2519804d28013b/rpm/harbour-skruuvi.spec) | Keto         | [1e637f9](https://github.com/miikasda/harbour-skruuvi/commit/1e637f9955c6f1abd7f2de699c658ecb6576251a) | To be released |
-| Improve custom time interval plot logic                                                                                                                               | mdx          | [358cc48](https://github.com/miikasda/harbour-skruuvi/commit/358cc48aef4f40bfa6f8d86d3763f31a5c4b753d) | To be released |
-| Enhance x-axis labels for long time interval plots                                                                                                                    |              | [d38ec5d](https://github.com/miikasda/harbour-skruuvi/commit/d38ec5d0430ef06f3e1dafe25ef2bf330a74b44e) | To be released |
-| Add about page                                                                                                                                                        |              | [4f0f7ea](https://github.com/miikasda/harbour-skruuvi/commit/4f0f7ea344052b216775f7de39f2d8c047dbf32e) | To be released |
-
+| Task                                               | Requested by | Commit                                                                                                 | Released in    |
+|----------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------|----------------|
+| Add the missing pyotherside requirement to spec    | Keto         | [1e637f9](https://github.com/miikasda/harbour-skruuvi/commit/1e637f9955c6f1abd7f2de699c658ecb6576251a) | To be released |
+| Improve custom time interval plot logic            | mdx          | [358cc48](https://github.com/miikasda/harbour-skruuvi/commit/358cc48aef4f40bfa6f8d86d3763f31a5c4b753d) | To be released |
+| Enhance x-axis labels for long time interval plots |              | [d38ec5d](https://github.com/miikasda/harbour-skruuvi/commit/d38ec5d0430ef06f3e1dafe25ef2bf330a74b44e) | To be released |
+| Add about page                                     |              | [4f0f7ea](https://github.com/miikasda/harbour-skruuvi/commit/4f0f7ea344052b216775f7de39f2d8c047dbf32e) | To be released |
+| Change device list icon to transparent             | attah        | [7735b03](https://github.com/miikasda/harbour-skruuvi/commit/7735b03720fb9986362e616563cbdaa2d8b1eadb) | To be released |
+| Show devicemenu open in screenshot                 | attah        | [485c47d](https://github.com/miikasda/harbour-skruuvi/commit/485c47d028aa7240a09ae7b738889029b8b38b8f) | To be released |
+| Add support for fullscreen plots                   |              | [babefec](https://github.com/miikasda/harbour-skruuvi/commit/babefecb9c05c21e069df1c9c753cfb34427a7ac) | To be released |
