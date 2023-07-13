@@ -27,6 +27,7 @@ Contributions are welcome.
   - This should be optional feature
 - Add "Fetch new data" option to Select device [ContextMenu](https://github.com/miikasda/harbour-skruuvi/blob/67202080821bdd88c01c057ffd61cc38d2c8337e/qml/pages/SelectDevicePage.qml#L178C16-L178C16)
   - This idea came from community member mdx
+- Do automatic building of packages on release with [github-sfos-build](https://github.com/CODeRUS/github-sfos-build) CI
 
 
 ## Finished
