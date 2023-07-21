@@ -3,7 +3,6 @@
 Contributions are welcome.
 
 ## To do
-- Add support for exporting the sensor readings as csv
 - Add support for distinguishing the different RuuviTag sensor
   - Devices could be distinguished with different images in the [SelectDevicePage](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/qml/pages/SelectDevicePage.qml)
   - We can get information from the model in [listdevices.cpp](https://github.com/miikasda/harbour-skruuvi/blob/dba14a83ddb587d7657f8c754a72374bc1404d2a/src/listdevices.cpp#L66)
@@ -41,3 +40,4 @@ Contributions are welcome.
 | Show devicemenu open in screenshot                      | attah        | [485c47d](https://github.com/miikasda/harbour-skruuvi/commit/485c47d028aa7240a09ae7b738889029b8b38b8f)                                                                                                         | To be released |
 | Add support for fullscreen plots                        |              | [babefec](https://github.com/miikasda/harbour-skruuvi/commit/babefecb9c05c21e069df1c9c753cfb34427a7ac)                                                                                                         | To be released |
 | Add notification if bluetooth is off to ListDevicesPage |              | [ddcc536](https://github.com/miikasda/harbour-skruuvi/commit/ddcc536961d3c74d3854373d1e91d4d3dd6c8483), [d7d0b80](https://github.com/miikasda/harbour-skruuvi/commit/d7d0b806fa7e60d8ce4d46e1fec39329d5b6bed0) | To be released |
+| Add csv export functionality                            |              | [c51b2ea](https://github.com/miikasda/harbour-skruuvi/commit/c51b2ea5b0113d673feaeeb5b6cfb81735a59233)                                                                                                         | To be released |
